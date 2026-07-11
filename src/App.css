@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left-panel {
+  width: 350px;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  overflow: auto;
+}
+
+.right-panel {
+  flex: 1;
+}
